@@ -41,6 +41,6 @@ Project brief: https://www.frontendpractice.com/projects/qrates
 
 ## Live Demo
 
-
+https://holardhimheji.github.io/qurates.com-clone/
 ## Author
 OLADAPO QUAREEB
